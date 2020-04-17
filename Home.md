@@ -12,7 +12,7 @@ A simple color Exploration app with a minimal UI style For iOS , Created as a re
 * A platform for users to directly purchase their discovered color in the form of watercolor by a built-in Web   UI Kit
 * Implementation of an Event Section which enables artists to know about various on going competitions, and workshops, like a bulletin board
 
-We are thankful to the many stackoverflow and medium contributors who helped indirectly, Chirag Mehta for his Color cataloging code and Zhe Qin for his Live color detection algorithm, And encourage people starting with swift programming to try and replicate this project, as it will help cover most basic skills in Xcode and swift development.
+We are thankful to the many stackoverflow and medium contributors who helped indirectly, Chirag Mehta for his Color cataloging code and Zhe Qin for his Live color detection algorithm,The team at MSRIT for introducing us to swift, And encourage people starting with swift programming to try and replicate this project, as it will help cover most basic skills in Xcode and swift development.
  
 Brought to you by the delightful cantin squad
 -[Jayanth (TheNova22)](https://github.com/TheNova22)
