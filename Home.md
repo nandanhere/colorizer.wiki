@@ -17,4 +17,4 @@ We are thankful to the many stackoverflow and medium contributors who helped ind
 Brought to you by the delightful cantin squad
 -[Jayanth (TheNova22)](https://github.com/TheNova22)
 -[Patrick](https://github.com/bmprateek)
-[me](https://github.com/nandanhere/colorizer )
+ - [me](https://github.com/nandanhere/colorizer )
